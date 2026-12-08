@@ -1,175 +1,180 @@
 {
-  "lastRun": "2026-12-08T03:18:25.663Z",
-  "date": "2026-12-08T03:18:25.663Z",
+  "lastRun": "2026-12-08T06:36:05.808Z",
+  "date": "2026-12-08T06:36:05.808Z",
   "corridors": {
     "USD_INR": {
       "wise": {
         "rate": 92.73,
-        "updated": "2026-12-08T03:18:26.170Z",
+        "updated": "2026-12-08T06:36:07.635Z",
         "source": "ecb-proxy"
       },
+      "sbi": {
+        "rate": 92.293,
+        "updated": "2026-12-08T06:36:09.734Z",
+        "source": "pdf"
+      },
       "icici": {
-        "rate": 92.36,
-        "updated": "2026-12-08T03:18:43.109Z",
+        "rate": 92.18,
+        "updated": "2026-12-08T06:36:15.151Z",
         "source": "scrape"
       },
       "wu": {
-        "rate": 92.2795,
-        "updated": "2026-12-08T03:18:45.875Z",
+        "rate": 92.2116,
+        "updated": "2026-12-08T06:36:17.614Z",
         "source": "api"
       },
       "remitly": {
-        "rate": 93.14,
-        "updated": "2026-12-08T03:18:48.750Z",
+        "rate": 92.98,
+        "updated": "2026-12-08T06:36:20.528Z",
         "source": "scrape"
       },
       "xoom": {
-        "rate": 92.5256,
-        "updated": "2026-12-08T03:18:51.545Z",
+        "rate": 92.3547,
+        "updated": "2026-12-08T06:36:23.278Z",
         "source": "scrape"
       }
     },
     "USD_MXN": {
       "wise": {
         "rate": 19.804,
-        "updated": "2026-12-08T03:19:28.383Z",
+        "updated": "2026-12-08T06:36:59.906Z",
         "source": "ecb-proxy"
       },
       "wu": {
         "rate": 19.5681,
-        "updated": "2026-12-08T03:19:29.056Z",
+        "updated": "2026-12-08T06:37:00.569Z",
         "source": "api"
       },
       "remitly": {
-        "rate": 20.42,
-        "updated": "2026-12-08T03:19:31.744Z",
+        "rate": 20.21,
+        "updated": "2026-12-08T06:37:03.281Z",
         "source": "scrape"
       },
       "xoom": {
-        "rate": 20.1163,
-        "updated": "2026-12-08T03:19:34.370Z",
+        "rate": 20.1061,
+        "updated": "2026-12-08T06:37:05.974Z",
         "source": "scrape"
       }
     },
     "USD_PHP": {
       "wise": {
         "rate": 64.173,
-        "updated": "2026-12-08T03:19:56.052Z",
+        "updated": "2026-12-08T06:37:27.389Z",
         "source": "ecb-proxy"
       },
       "wu": {
         "rate": 63.0152,
-        "updated": "2026-12-08T03:19:56.689Z",
+        "updated": "2026-12-08T06:37:27.960Z",
         "source": "api"
       },
       "xoom": {
-        "rate": 62.3263,
-        "updated": "2026-12-08T03:20:14.146Z",
+        "rate": 62.3434,
+        "updated": "2026-12-08T06:37:45.859Z",
         "source": "scrape"
       }
     },
     "USD_PKR": {
       "wise": {
         "rate": 276.168287,
-        "updated": "2026-12-08T03:20:51.639Z",
+        "updated": "2026-12-08T06:38:23.183Z",
         "source": "ecb-proxy"
       },
       "wu": {
         "rate": 276.4621,
-        "updated": "2026-12-08T03:20:52.421Z",
+        "updated": "2026-12-08T06:38:23.849Z",
         "source": "api"
       },
       "remitly": {
         "rate": 277.39,
-        "updated": "2026-12-08T03:20:55.313Z",
+        "updated": "2026-12-08T06:38:26.692Z",
         "source": "scrape"
       },
       "xoom": {
-        "rate": 267.1822,
-        "updated": "2026-12-08T03:20:58.150Z",
+        "rate": 267.1338,
+        "updated": "2026-12-08T06:38:29.600Z",
         "source": "scrape"
       }
     },
     "GBP_INR": {
       "wise": {
         "rate": 120.41,
-        "updated": "2026-12-08T03:21:19.911Z",
+        "updated": "2026-12-08T06:38:51.435Z",
         "source": "ecb-proxy"
       },
       "sbi": {
-        "rate": 119.41122,
-        "updated": "2026-12-08T03:21:22.007Z",
+        "rate": 118.91121,
+        "updated": "2026-12-08T06:38:53.411Z",
         "source": "pdf"
       },
       "icici": {
-        "rate": 120.8,
-        "updated": "2026-12-08T03:21:24.864Z",
+        "rate": 120.6,
+        "updated": "2026-12-08T06:38:57.797Z",
         "source": "scrape"
       },
       "xoom": {
         "rate": 119.4035,
-        "updated": "2026-12-08T03:21:44.326Z",
+        "updated": "2026-12-08T06:39:17.273Z",
         "source": "scrape"
       }
     },
     "EUR_INR": {
       "wise": {
         "rate": 100.751,
-        "updated": "2026-12-08T03:22:21.072Z",
+        "updated": "2026-12-08T06:39:53.945Z",
         "source": "ecb-proxy"
       },
       "sbi": {
-        "rate": 99.46102,
-        "updated": "2026-12-08T03:22:33.596Z",
+        "rate": 99.35101,
+        "updated": "2026-12-08T06:39:55.699Z",
         "source": "pdf"
       },
       "icici": {
-        "rate": 100.7484,
-        "updated": "2026-12-08T03:22:38.424Z",
+        "rate": 100.6018,
+        "updated": "2026-12-08T06:39:59.939Z",
         "source": "scrape"
       },
       "xoom": {
         "rate": 99.7156,
-        "updated": "2026-12-08T03:22:57.867Z",
+        "updated": "2026-12-08T06:40:19.376Z",
         "source": "scrape"
       }
     },
     "CAD_INR": {
       "wise": {
         "rate": 65.223,
-        "updated": "2026-12-08T03:23:34.983Z",
+        "updated": "2026-12-08T06:40:56.187Z",
         "source": "ecb-proxy"
       },
       "sbi": {
-        "rate": 64.666,
-        "updated": "2026-12-08T03:23:36.992Z",
+        "rate": 64.1965,
+        "updated": "2026-12-08T06:40:58.165Z",
         "source": "pdf"
       },
       "icici": {
         "rate": 64.07,
-        "updated": "2026-12-08T03:23:41.209Z",
+        "updated": "2026-12-08T06:41:03.610Z",
         "source": "scrape"
       },
       "xoom": {
         "rate": 64.3329,
-        "updated": "2026-12-08T03:24:00.693Z",
+        "updated": "2026-12-08T06:41:23.146Z",
         "source": "scrape"
       }
     },
     "AUD_INR": {
       "wise": {
         "rate": 61.127,
-        "updated": "2026-12-08T03:24:37.741Z",
+        "updated": "2026-12-08T06:41:59.751Z",
         "source": "ecb-proxy"
       },
       "sbi": {
-        "rate": 60.1862,
-        "updated": "2026-12-08T03:24:40.021Z",
+        "rate": 59.6761,
+        "updated": "2026-12-08T06:42:01.505Z",
         "source": "pdf"
       },
       "xoom": {
-        "rate": 60.9692,
-        "updated": "2026-12-08T03:24:59.565Z",
+        "rate": 60.6384,
+        "updated": "2026-12-08T06:42:20.978Z",
         "source": "scrape"
       }
     }
